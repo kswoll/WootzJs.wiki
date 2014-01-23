@@ -70,7 +70,8 @@ Notable Language Features Supported:
 at the time of capture if the value were to change in the outer scope.
 
 There are extensive QUnit tests that allow for a high degree of confidence in the reliability
-of its output.  
+of its output.  It is implemented using Roslyn, which means it will be first in line to take
+advantage of future language improvements, since those will now be implemented via Roslyn itself.
 
 What WootzJs Is Not
 ------
