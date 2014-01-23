@@ -13,7 +13,9 @@ Script#
 -------
 
 Script# is very stable and consistent -- the featureset it implements works and there are rarely edge-case 
-surprises that fail.  However, it is still stuck in C# 2.0 (without even the generics found in
+surprises that fail.  Furthermore, it has excellent Visual Studio integration, and it provides a custom implementation of `mscorlib`.  This means that you know precisely what functionality has actually been implemented at the tooling level.  If, for example, `Console.Write()` is not implemented, that method will not be available in your editor.  
+
+However, it is still stuck in C# 2.0 (without even the generics found in
 that version of C#).  This means that the modern C# developer is giving up an *enormous* set of
 language features that most of us depend on without reservation -- particularly the 
 aforementioned generics in addition to lambdas and LINQ.  This makes Script# essentially a non-starter
