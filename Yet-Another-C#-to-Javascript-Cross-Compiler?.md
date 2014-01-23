@@ -70,6 +70,8 @@ There are extensive QUnit tests that allow for a high degree of confidence in th
 of its output.  It is implemented using Roslyn, which means it will be first in line to take
 advantage of future language improvements, since those will now be implemented via Roslyn itself.
 
+Two important areas that are currently unimplemented are native minification and Visual Studio integration.  Currently, the Visual Studio support is on par with JSIL.  And minification is left to some external tool, the efficacy of which I am dubious.  Future plans call for generating unique identifiers within each namespace that are autoincremented and short.  Combined with reducing all unnecessary whitespace will reduce the generated output by approximately 20x.  Also, better Visual Studio integration on par with Script# is forthcoming.
+
 What WootzJs Is Not
 ------
 
