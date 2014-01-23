@@ -30,7 +30,7 @@ download.  Furthermore, this project is really not designed to be used in the co
 and the amount of effort required to get started is a bit daunting.
 
 This toolkit too implements a custom `mscorlib`, again allowing you to know what capabilities are available
-to you.
+to you.  However, it has poor Visual Studio integration, forcing you to create all the custom build steps necessary to invoke the compiler and copy the output to the desired location.
 
 SharpKit
 -------
