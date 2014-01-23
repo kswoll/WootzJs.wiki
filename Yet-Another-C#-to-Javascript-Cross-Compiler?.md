@@ -12,8 +12,7 @@ All of these products bring something to the table that the others do not.
 Script#
 -------
 
-Script# is very stable and consistent -- the featureset it implements works and there are rarely edge-case 
-surprises that fail.  Furthermore, it has excellent Visual Studio integration, and it provides a custom implementation of `mscorlib`.  This means that you know precisely what functionality has actually been implemented at the tooling level.  If, for example, `Console.Write()` is not implemented, that method will not be available in your editor.  
+Script# is very stable and has extensive integration with 3rd party Javascript libraries.  Furthermore, it has excellent Visual Studio integration, and it provides a custom implementation of `mscorlib`.  This means that you know precisely what functionality has actually been implemented at the tooling level.  If, for example, `Console.Write()` is not implemented, that method will not be available in your editor.  
 
 However, it is still stuck in C# 2.0 (without even the generics found in
 that version of C#).  This means that the modern C# developer is giving up an *enormous* set of
@@ -37,9 +36,7 @@ SharpKit
 -------
 
 This commercial product strives to provide support for most of the C# 4.0 language features.  It generally
-succeeds and there's a decent chance this product will meet your needs.  It is lightweight (small .JS files),
-supports modern C# language features (generics, LINQ, etc.) and is usually reliable, though there are a 
-surprising number of edge cases that you will invariably encounter that are not supported.  
+succeeds and there's a decent chance this product will meet your needs.  It is lightweight (small .JS files), supports modern C# language features (generics, LINQ, etc.) and is usually reliable.  It also has a large number of bindings for 3rd party Javascript librarires.  However, there are a surprising number of edge cases that you will invariably encounter that are not supported.  
 
 For example,
 the type system is shallow and does not support representing generics or arrays (i.e. `typeof(Foo[]) == 
