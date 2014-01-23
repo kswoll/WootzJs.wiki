@@ -3,9 +3,9 @@ Javascript that can be run in any browser (or other host).  You may be wondering
 another C# to JS compiler, since there are already at least three options available to 
 developers wishing to leverage this concept.  
 
-* Script#
-* JSIL
-* SharpKit
+* [Script#](http://scriptsharp.com/)
+* [JSIL](http://jsil.org/)
+* [SharpKit](http://sharpkit.net/)
 
 All of these products bring something to the table that the others do not.  
 
