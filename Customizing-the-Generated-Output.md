@@ -1,0 +1,3 @@
+In general, your C# will translate to Javascript without your having to provide any further info to control the generation process.  However, sometimes you will want to customize certain aspects of the generated code.  To do this, you annotate your member with `[Js(...)]` and pass properties with their own unique characteristics.
+
+* `Export`:  Defaults to true.  Usage: `[Js(Export = false)]`.  When specified, the class will be completely omitted from the generated output.  This feature is used when you want to map a C# class to an existing Javascript type.  For example, this is used to create bindings to jQuery.  The method signatures of the jQuery API are surfaced in C# but the references translate directly to jQuery interactions.
