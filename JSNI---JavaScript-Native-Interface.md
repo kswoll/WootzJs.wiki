@@ -1,0 +1,3 @@
+`Jsni` is a class that contains methods that allow you to create Javascript constructs that are otherwise inexpressible in ordinary C#.  For example, the `parseInt` and `parseFloat` global functions are surfaced through this class.  Creating raw Javascript functions (as opposed to C# delegates that contain a reference to `this`) can also be done through this class by using one of the `function` or `procedure` overloads and passing in a C# lambda.
+
+* `Jsni.regex(pattern[, suffix])`: This allows you to create a Javascript regular expression literal.  The result of invoking this method will be the javascript `/pattern` (or `/pattern/suffix`).  
