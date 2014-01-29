@@ -3,3 +3,5 @@ In general, your C# will translate to Javascript without your having to provide 
 * `Export`:  Defaults to true.  Usage: `[Js(Export = false)]`.  When specified, the class will be completely omitted from the generated output.  This feature is used when you want to map a C# class to an existing Javascript type.  For example, this is used to create bindings to jQuery.  The method signatures of the jQuery API are surfaced in C# but the references translate directly to jQuery interactions.
 
 * `Name`: Overrides the name of the symbol.  For classes, fields, properties, methods, etc., this identifier will be used instead of what would otherwise have been generated.  This is generally used in conjunction with `Export = false` so that a C# identifier can be mapped to a Javascript identifier.  The difference often being caused by reasons such as different preferred case-style or forcing overloaded methods to funnel to a common Javascript function.
+
+* `Extension`: If true, all invocations to the method or property will be invoked by proxy.  `method.apply(this, arguments);` This can be useful when creating a stand-in class that represents a built-in type.
