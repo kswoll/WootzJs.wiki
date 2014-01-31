@@ -6,7 +6,7 @@ Let's start with a simple "Hello World" app, where the message is printed out to
 
 2. Now let's open Visual Studio and create a new ordinary Console application.  We will assume you name it "HelloWorld", Make sure to create it in a folder that does not contain spaces, as Roslyn seems to have some difficulty in that regard.  (WootzJs implements console applications as you'd expect - you supply an entry point and that method will be invoked upon load.)
 
-3. Now we need to edit the project file.  Either close the project and edit it in VS, or modify it in a separate text editor. Add the following lines under the root node, above the other `Import` nodes.
+3. Now we need to edit the project file.  Either close the project and edit it in VS, or modify it in a separate text editor. Add the following lines under the root node, above the other `Import` nodes near the bottom.
 
     a. First:
 
