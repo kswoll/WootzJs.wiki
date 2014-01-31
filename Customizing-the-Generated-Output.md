@@ -5,3 +5,10 @@ In general, your C# will translate to Javascript without your having to provide 
 * `Name`: Overrides the name of the symbol.  For classes, fields, properties, methods, etc., this identifier will be used instead of what would otherwise have been generated.  This is generally used in conjunction with `Export = false` so that a C# identifier can be mapped to a Javascript identifier.  The difference often being caused by reasons such as different preferred case-style or forcing overloaded methods to funnel to a common Javascript function.
 
 * `Extension`: If true, all invocations to the method or property will be invoked by proxy.  `method.apply(this, arguments);` This can be useful when creating a stand-in class that represents a built-in type.
+
+* `BuiltIn`: When true, the class declaration will not be written out, but all the member declarations will.  This allows you to instrument an existing built-in type.
+
+
+* `BaseType`: Forces the class to behave as though it were subclassing this type.  This is mostly used for native structs that cannot subclass in C# but where it is desired to inherit behavior from a common type.
+
+* `InvokeConstructorAsClass`: Replaces instantiations of this class with invocations of the class as though it were a function. For example, the jQuery class uses this value in conjunction with overriding the name to `$` such that instead of `new jQuery(...)` resolving to `new $(...)` it instead generates `$(...)`.
