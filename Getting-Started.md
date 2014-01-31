@@ -37,6 +37,20 @@ Let's start with a simple "Hello World" app, where the message is printed out to
 
         Console.WriteLine("Hello World");
 
+    The complete compilation unit should look like:
+
+        using System;
+        
+        namespace WootzJsHelloWorld
+        {
+            class Program
+            {
+                static void Main()
+                {
+                    Console.WriteLine("Hello World");
+                }
+            }
+        }
 6. Finally, create an html page to test the results.  You can use the following template.  Name it `helloworld.html` and save it in the output folder of your project (which contains your .js files):
 
         <!DOCTYPE html>
