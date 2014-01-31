@@ -8,13 +8,13 @@ Let's start with a simple "Hello World" app, where the message is printed out to
 
 3. Now we need to edit the project file.  Either close the project and edit it in VS, or modify it in a separate text editor. 
 
-    a. Add the following line under the root node, surrounding the other `Import` nodes:
+    a. Add the following lines under the root node, above the other `Import` nodes.  First:
 
         <Import Project="c:\dev\WootzJs\build\WootzJs.targets" />
 
         This imports the WootzJs targets file, which overrides `mscorlib` and prevents `System.Core` from being imported.  This allows you to know while writing your code whether a particular BCL features is available or not.
 
-    b. Add the following property group somewhere under the root node; after the project imports is a good place:
+    b. And then:
 
         <PropertyGroup>
             <PostBuildEvent>$(SolutionDir)..\WootzJs\WootzJs.Compiler\bin\debug\WootzJs.Compiler.exe $(ProjectPath) $(OutDir)
