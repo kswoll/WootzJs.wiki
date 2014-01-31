@@ -39,14 +39,14 @@ Let's start with a simple "Hello World" app, where the message is printed out to
 
 6. Finally, create an html page to test the results.  You can use the following template.  Name it `helloworld.html` and save it in the output folder of your project (which contains your .js files):
 
-    <!DOCTYPE html>
-    <html xmlns="http://www.w3.org/1999/xhtml">
-        <head>
-            <title>Hoops.Web</title>
-        </head>
-        <body>
-        </body>
+        <!DOCTYPE html>
+        <html xmlns="http://www.w3.org/1999/xhtml">
+            <head>
+                <title>Hoops.Web</title>
+            </head>
+            <body>
+            </body>
 
-        <script src="mscorlib.js"></script>
-        <script src="HelloWorld.js"></script>
-    </html>
+            <script src="mscorlib.js"></script>
+            <script src="HelloWorld.js"></script>
+        </html>
