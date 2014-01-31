@@ -18,3 +18,5 @@ Each C# project is compiled into a single output .js file.  The file is composed
         "use strict";
 
     Strict mode makes errors easier to reason about, if for no other reason than that you never want `this` to spontaneously be the `window` object.
+
+* The next chunk defines the assembly related data.  In particular, it creates an array to store all the type functions in the assembly.  Also, it creates a function that will lazily create the `System.Reflection.Assembly` instance representing the assembly when using either `typeof(T)` or `AppDomain.CurrentDomain.GetAssemblies()`.  This includes all the assembly level attributes you may have in your `AssemblyInfo.cs` file or elsewhere.
