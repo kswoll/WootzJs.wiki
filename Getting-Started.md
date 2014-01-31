@@ -10,7 +10,7 @@ Let's start with a simple "Hello World" app, where the message is printed out to
 
     a. Add the following lines under the root node, above the other `Import` nodes.  
 
-        First:
+    First:
 
         <Import Project="c:\dev\WootzJs\build\WootzJs.targets" />
 
