@@ -8,3 +8,14 @@ Next let's move beyond writing to the developer console, and start creating HTML
     And add this line immediately below:
 
         copy c:\dev\WootzJs\build\WootzJs.Web.js $(TargetDir)
+
+Now modify your `Program` so that your `Main` method has this line:
+
+    Document.Body.AppendChild(Document.CreateTextNode("Hello World"));
+
+Now you'll see the "Hello World" displayed in the browser.   We'll finish with a bit of DOM manipulation to surround the "Hello World" with a red box:
+
+    var div = Document.CreateElement("div");
+    div.AppendChild(Document.CreateTextNode("Hello World"));
+    div.Style.BackgroundColor = "red";
+    Document.Body.AppendChild(div);
