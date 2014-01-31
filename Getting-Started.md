@@ -37,4 +37,4 @@ Let's start with a simple "Hello World" app, where the message is printed out to
 
 4. The Console project template creates a `Program` class with a `Main` method.  Thus, to implement the core logic (such as it is), add the following line to the method:
 
-    Console.WriteLine("Hello World");
+        Console.WriteLine("Hello World");
