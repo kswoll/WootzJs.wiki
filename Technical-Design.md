@@ -14,5 +14,7 @@ The transformation process is multiphase.
 Each C# project is compiled into a single output .js file.  The file is composed of several key parts:
 
 * Strict Mode - The first line of the file is always:
+
         "use strict";
+
     Strict mode makes errors easier to reason about, if for no other reason than that you never want `this` to spontaneously be the `window` object.
