@@ -5,7 +5,7 @@ The transformation process is multiphase.
 
 1. All methods with `yield` statements are compiled into iterator classes that implement `IEnumerable` and `IEnumerator` (and their generic versions if that's what the method returns).  This is implemented using a state machine roughly similar to the output of the normal C# compiler.
 
-2. All anonymous types are discovered and their Javascript representation is compiled.
+2. All expressions that instantiate new anonymous types are discovered.  Their (distinct) types are compiled into Javascript.
 
 3. Each type in the assembly is compiled using a visitor that knows how to convert every (applicable) C# syntax type into Javascript.
 
@@ -15,3 +15,4 @@ Each C# project is compiled into a single output .js file.  The file is composed
 
 * Strict Mode - The first line of the file is always:
         "use strict";
+    Strict mode makes errors easier to reason about, if for no other reason than that you never want `this` to spontaneously be the `window` object.
