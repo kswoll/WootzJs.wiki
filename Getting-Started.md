@@ -19,11 +19,9 @@ Let's start with a simple "Hello World" app, where the message is printed out to
         <PropertyGroup>
             <PostBuildEvent>$(SolutionDir)..\WootzJs\WootzJs.Compiler\bin\debug\WootzJs.Compiler.exe $(ProjectPath) $(OutDir)
                 if errorlevel 1 goto BuildEventFailed
-                copy $(SolutionDir)..\WootzJs\build\mscorlib.js $(TargetDir)
-                copy $(SolutionDir)..\WootzJs\WootzJs.Web\bin\Debug\WootzJs.Web.js $(TargetDir)
-                copy $(SolutionDir)..\WootzJs\WootzJs.JQuery\bin\Debug\WootzJs.JQuery.js $(TargetDir)
-                copy $(SolutionDir)Common.Scripts\bin\Common.Scripts.js $(TargetDir)
-                copy $(SolutionDir)Hoops.Models\bin\Debug\Hoops.Models.js $(TargetDir)
+                copy $(SolutionDir)c:\dev\WootzJs\build\mscorlib.js $(TargetDir)
+                copy $(SolutionDir)c:\dev\WootzJs\WootzJs.Web\bin\Debug\WootzJs.Web.js $(TargetDir)
+                copy $(SolutionDir)c:\dev\WootzJs\WootzJs.JQuery\bin\Debug\WootzJs.JQuery.js $(TargetDir)
                 if errorlevel 1 goto BuildEventFailed
                 goto BuildEventOK
                 :BuildEventFailed
