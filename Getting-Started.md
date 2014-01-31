@@ -42,7 +42,7 @@ Let's start with a simple "Hello World" app, where the message is printed out to
         <!DOCTYPE html>
         <html xmlns="http://www.w3.org/1999/xhtml">
             <head>
-                <title>Hoops.Web</title>
+                <title>HelloWorld</title>
             </head>
             <body>
             </body>
@@ -50,3 +50,5 @@ Let's start with a simple "Hello World" app, where the message is printed out to
             <script src="mscorlib.js"></script>
             <script src="HelloWorld.js"></script>
         </html>
+
+That's it.  Open `helloworld.html` in a browser, and open up your developer tools and you should see "Hello World" in the console.
