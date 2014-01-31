@@ -13,6 +13,7 @@ Let's start with a simple "Hello World" app, where the message is printed out to
         <Import Project="c:\dev\WootzJs\build\WootzJs.targets" />
 
     b. Add the following property group somewhere under the root node; after the project imports is a good place:
+
         <PropertyGroup>
             <PostBuildEvent>$(SolutionDir)..\WootzJs\WootzJs.Compiler\bin\debug\WootzJs.Compiler.exe $(ProjectPath) $(OutDir)
                 if errorlevel 1 goto BuildEventFailed
