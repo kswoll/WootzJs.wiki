@@ -6,9 +6,9 @@ For the time being, there is no plugin, installer, project template, etc.  So to
 
 3. Now the manual labor.  Either close the project and edit it in VS, or modify it in a separate text editor. Add the following line under the root node, surrounding the other `Import` nodes:
 
-            <Import Project="c:\dev\WootzJs\build\WootzJs.targets" />
+        <Import Project="c:\dev\WootzJs\build\WootzJs.targets" />
 
-        This imports the WootzJs targets file, which overrides `mscorlib` and prevents `System.Core` from being imported.  This allows you to know while writing your code whether a particular BCL features is available or not.
+    This imports the WootzJs targets file, which overrides `mscorlib` and prevents `System.Core` from being imported.  This allows you to know while writing your code whether a particular BCL features is available or not.
 
 4. The Console project template creates a `Program` class with a `Main` method.  Thus, to finish up, add the following line to the method:
 
