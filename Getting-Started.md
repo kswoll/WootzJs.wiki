@@ -31,8 +31,10 @@ Let's start with a simple "Hello World" app, where the message is printed out to
                 echo POSTBUILDSTEP for $(ProjectName) COMPLETED OK</PostBuildEvent>
         </PropertyGroup>
 
-    This executes the compiler and copies the output to your output folder.
+    This executes the compiler and copies the output to your output folder.  Now reload the project if VS doesn't prompt you to.
 
-4. The Console project template creates a `Program` class with a `Main` method.  Thus, to implement the core logic (such as it is), add the following line to the method:
+4. Remove the default project references that Visual Studio adds.  These are usually: "Microsoft.CSharp", "System", "System.Core", "System.Data", "System.Data.DataSetExtensions", "System.Xml", "System.Xml.Linq".
+
+5. The Console project template creates a `Program` class with a `Main` method.  Thus, to implement the core logic (such as it is), add the following line to the method:
 
         Console.WriteLine("Hello World");
