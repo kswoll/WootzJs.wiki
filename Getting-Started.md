@@ -8,7 +8,9 @@ Let's start with a simple "Hello World" app, where the message is printed out to
 
 3. Now we need to edit the project file.  Either close the project and edit it in VS, or modify it in a separate text editor. 
 
-    a. Add the following lines under the root node, above the other `Import` nodes.  First:
+    a. Add the following lines under the root node, above the other `Import` nodes.  
+
+        First:
 
         <Import Project="c:\dev\WootzJs\build\WootzJs.targets" />
 
