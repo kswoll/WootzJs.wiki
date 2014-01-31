@@ -1,4 +1,6 @@
-For the time being, there is no plugin, installer, project template, etc.  So to create a new WootzJs project, you have to perform a few manual steps.  Automation of this is planned for the future.  So let's start with a simple "Hello World" app, where the message is printed out to your browser's developer console.  
+For the time being, there is no plugin, installer, project template, etc.  So to create a new WootzJs project, you have to perform a few manual steps.  Automation of this is planned for the future.  
+
+Let's start with a simple "Hello World" app, where the message is printed out to your browser's developer console.  
 
 1. First things first, you must checkout this repo somewhere.  For the sake of this document, we will assume that you are checking out to `C:\dev\WootzJs`.  
 
