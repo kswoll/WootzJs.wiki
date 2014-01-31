@@ -1,0 +1,1 @@
+WootzJs is open source, and contributions are welcome.  If making any changes to `WootzJs.Compiler` or `WootzJs.Runtime`, please make sure to include unit tests in `WootzJs.Compiler.Tests` that guarantees the changes have the desired effect.
