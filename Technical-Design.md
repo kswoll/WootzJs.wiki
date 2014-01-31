@@ -27,3 +27,5 @@ Each C# project is compiled into a single output .js file.  The file is composed
         MyProduct.MyNamespace = MyProduct.MyNamespace || {};
 
     The namespace objects are created using `||` because assemblies often have at least portions of their namespaces that would otherwise collide with those in other assemblies.
+
+* Finally, each type is sorted based on their dependency graph so that types with few dependencies (such as those that implicitly or explicitly derive from `object`) are placed before types with many dependencies.  This ensures that a type's dependencies always come first.
