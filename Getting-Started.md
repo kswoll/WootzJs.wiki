@@ -12,7 +12,7 @@ Let's start with a simple "Hello World" app, where the message is printed out to
 
         <Import Project="c:\dev\WootzJs\build\WootzJs.targets" />
 
-        This imports the WootzJs targets file, which overrides `mscorlib` and prevents `System.Core` from being imported.  This allows you to know while writing your code whether a particular BCL features is available or not.
+    This imports the WootzJs targets file, which overrides `mscorlib` and prevents `System.Core` from being imported.  This allows you to know while writing your code whether a particular BCL features is available or not.
 
     b. And then:
 
