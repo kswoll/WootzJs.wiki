@@ -20,3 +20,10 @@ Each C# project is compiled into a single output .js file.  The file is composed
     Strict mode makes errors easier to reason about, if for no other reason than that you never want `this` to spontaneously be the `window` object.
 
 * The next chunk defines the assembly related data.  In particular, it creates an array to store all the type functions in the assembly.  Also, it creates a function that will lazily create the `System.Reflection.Assembly` instance representing the assembly when using either `typeof(T)` or `AppDomain.CurrentDomain.GetAssemblies()`.  This includes all the assembly level attributes you may have in your `AssemblyInfo.cs` file or elsewhere.
+
+* The next section declares all the namespaces defined in your assembly.  For example, if you have a namespace such as `namespace MyProduct.MyNamespace { ... }`, the compiler will generate:
+
+        window.MyProduct = window.MyProduct || {};
+        MyProduct.MyNamespace = MyProduct.MyNamespace || {};
+
+    The namespace objects are created using `||` because assemblies often have at least portions of their namespaces that would otherwise collide with those in other assemblies.
