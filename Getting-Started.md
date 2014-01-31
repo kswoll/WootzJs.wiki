@@ -41,7 +41,7 @@ Let's start with a simple "Hello World" app, where the message is printed out to
 
         using System;
         
-        namespace WootzJsHelloWorld
+        namespace HelloWorld
         {
             class Program
             {
