@@ -1,0 +1,6 @@
+Next let's move beyond writing to the developer console, and start creating HTML elements.  In the previous example, you only interacted with types that were provided to you by WootzJs' implementation of `mscorlib`, which you get automatically by adding the `WootzJs` targets entry.  However, to interact with the browser, you need to add a reference to `WootzJs.Web`.  This involves two steps.  
+
+1. Add a reference to `WootzJs.Web.dll`, found in the WootzJs build folder.
+2. Make sure the `WootzJs.Web` .js file is copied to your project's output folder by adding this line to your Post-build event:
+
+        copy c:\dev\WootzJs\build\mscorlib.js $(TargetDir)
