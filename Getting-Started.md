@@ -4,7 +4,7 @@ Let's start with a simple "Hello World" app, where the message is printed out to
 
 1. First things first, you must checkout this repo somewhere.  For the sake of this document, we will assume that you are checking out to `C:\dev\WootzJs`.  
 
-2. Now let's open Visual Studio and create a new ordinary Console application.  Make sure to create it in a folder that does not contain spaces, as Roslyn seems to have some difficulty in that regard.  (WootzJs implements console applications as you'd expect - you supply an entry point and that method will be invoked upon load.)
+2. Now let's open Visual Studio and create a new ordinary Console application.  We will assume you name it "HelloWorld", Make sure to create it in a folder that does not contain spaces, as Roslyn seems to have some difficulty in that regard.  (WootzJs implements console applications as you'd expect - you supply an entry point and that method will be invoked upon load.)
 
 3. Now we need to edit the project file.  Either close the project and edit it in VS, or modify it in a separate text editor. Add the following lines under the root node, above the other `Import` nodes.
 
@@ -36,3 +36,17 @@ Let's start with a simple "Hello World" app, where the message is printed out to
 5. The Console project template creates a `Program` class with a `Main` method.  Thus, to implement the core logic (such as it is), add the following line to the method:
 
         Console.WriteLine("Hello World");
+
+6. Finally, create an html page to test the results.  You can use the following template.  Name it `helloworld.html` and save it in the output folder of your project (which contains your .js files):
+
+    <!DOCTYPE html>
+    <html xmlns="http://www.w3.org/1999/xhtml">
+        <head>
+            <title>Hoops.Web</title>
+        </head>
+        <body>
+        </body>
+
+        <script src="mscorlib.js"></script>
+        <script src="HelloWorld.js"></script>
+    </html>
