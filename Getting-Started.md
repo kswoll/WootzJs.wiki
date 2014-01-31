@@ -4,7 +4,7 @@ For the time being, there is no plugin, installer, project template, etc.  So to
 
 2. Now let's open Visual Studio and create a new ordinary Console application.  (WootzJs implements console applications as you'd expect -- you supply an entry point and that method will be invoked upon load.)
 
-3. Now the manual labor.  Either close the project and edit it in VS, or modify it in a separate text editor. Add the following line under the root node, surrounding the other `Import` nodes:
+3. Now we need to edit the project file.  Either close the project and edit it in VS, or modify it in a separate text editor. Add the following line under the root node, surrounding the other `Import` nodes:
 
         <Import Project="c:\dev\WootzJs\build\WootzJs.targets" />
 
