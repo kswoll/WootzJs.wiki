@@ -12,6 +12,8 @@ Let's start with a simple "Hello World" app, where the message is printed out to
 
         <Import Project="c:\dev\WootzJs\build\WootzJs.targets" />
 
+        This imports the WootzJs targets file, which overrides `mscorlib` and prevents `System.Core` from being imported.  This allows you to know while writing your code whether a particular BCL features is available or not.
+
     b. Add the following property group somewhere under the root node; after the project imports is a good place:
 
         <PropertyGroup>
@@ -31,7 +33,7 @@ Let's start with a simple "Hello World" app, where the message is printed out to
                 echo POSTBUILDSTEP for $(ProjectName) COMPLETED OK</PostBuildEvent>
         </PropertyGroup>
 
-    This imports the WootzJs targets file, which overrides `mscorlib` and prevents `System.Core` from being imported.  This allows you to know while writing your code whether a particular BCL features is available or not.
+    This executes the compiler and copies the output to your output folder.
 
 4. The Console project template creates a `Program` class with a `Main` method.  Thus, to implement the core logic (such as it is), add the following line to the method:
 
