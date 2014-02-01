@@ -11,3 +11,6 @@ The design is focused on facilitating [single-page applications](http://en.wikip
     There are several other options available to those who want to convert C# to Javascript.  How do the available options compare with WootzJs?
 * [Technical Overview](https://github.com/kswoll/WootzJs/wiki/Technical-Design)
     A technical description of the transformation process and its generated output.
+* [JSNI](https://github.com/kswoll/WootzJs/wiki/JSNI---JavaScript-Native-Interface), or JavaScript Native Interface, is how you generate JS code that would be otherwise inexpressible in C#.
+* [Customizing the Generated Output](https://github.com/kswoll/WootzJs/wiki/Customizing-the-Generated-Output)
+    Similar to JSNI, you can use `[Js]` attribute to customize various aspects of the generation process.  
