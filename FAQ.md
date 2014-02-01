@@ -7,7 +7,7 @@ The only core feature of C# that is not implemented yet is async/await.  Notably
 * C#-style lambdas and closures
 * anonyous types
 
-####Why might I not want to use C#?####
+####Why might I not want to use WootzJs?####
 * you want the .JS output to be clean, as though you handwrote it
 * you don't want to interact with the Javascript through C# syntax such as namespaces and classes.
 
