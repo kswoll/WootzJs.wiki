@@ -97,8 +97,3 @@ of constructor overloads go right out the window.  (Needless to say, all forms o
 foreign concept to JS).  This means that if you have a class `Foo` in Javascript, you would construct it via 
 `new Foo(arg1, arg2, ...)`.  In WootzJs, each constructor is its own method defined in the prototype.  Thus,
 to instantiate `Foo` in WootzJs, the compiler generates code like `Foo.prototype.$ctor.$new()`.  
-
-Who is WootzJs for?
-======
-
-The goal of WootzJs is to allow you to write Single-page web applications.  It is geared for those who either want to generate the UI entirely in code (JS) or where the HMTL file mostly exists to supply templates for client-side rendering.
