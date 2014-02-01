@@ -14,3 +14,5 @@ The design is focused on facilitating [single-page applications](http://en.wikip
 * [JSNI](https://github.com/kswoll/WootzJs/wiki/JSNI---JavaScript-Native-Interface), or JavaScript Native Interface, is how you generate JS code that would be otherwise inexpressible in C#.
 * [Customizing the Generated Output](https://github.com/kswoll/WootzJs/wiki/Customizing-the-Generated-Output)
     Similar to JSNI, you can use `[Js]` attribute to customize various aspects of the generation process.  
+* [Contributing](https://github.com/kswoll/WootzJs/wiki/Contributing) to WootzJs
+* [Project Map](https://github.com/kswoll/WootzJs/wiki/Project-Map)
