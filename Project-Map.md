@@ -9,3 +9,5 @@ This repo is composed of a number of sub-projects.
 * `WootzJs.Web`: Provides bindings to the browser, including its DOM.  [MDN's DOM reference](https://developer.mozilla.org/en-US/docs/DOM/DOM_Reference) is a good resource and representation of what is afforded by this API.
 
 * `WootzJs.JQuery`: Provides bindings to jQuery.
+
+* `WootzJs.Mvc`: A UI framework to support an MVC architecture with programmatic C#-built views.
