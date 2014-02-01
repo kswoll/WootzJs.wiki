@@ -101,12 +101,4 @@ to instantiate `Foo` in WootzJs, the compiler generates code like `Foo.prototype
 Who is WootzJs for?
 ======
 
-The goal of WootzJs is to allow you to write Javascript applications in a similar fashion to Google Web 
-Toolkit.  This implies the following patterns:
-
-* The UI is created via C#, no HTML is involved.  
-* The styles are defined in C#, no CSS files are involved (except for a CSS reset file).
-* The goal is to live within C#, interoperability is not prioritized (though the system supports a native
-interface that will allow you to interact with any sort of existing JS files).
-
-That being said, other use-cases will be supported, but with sometimes non-ideal syntax.
+The goal of WootzJs is to allow you to write Single-page web applications.  It is geared for those who either want to generate the UI entirely in code (JS) or where the HMTL file mostly exists to supply templates for client-side rendering.
