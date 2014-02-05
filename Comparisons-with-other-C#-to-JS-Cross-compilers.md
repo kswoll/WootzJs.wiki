@@ -53,7 +53,7 @@ WootzJs
 
 WootzJs strives to be a fairly lightweight (goal is a ~100k minified JS file) cross-compiler that allows
 for all the major C# language features.  In fact, all features except for async/await should be already
-supported. (and support for async is forthcoming, but will probably take a couple weeks to implement)
+supported. (and support for async is forthcoming, but will probably take some time to implement)
 
 Notable Language Features Supported:
 
