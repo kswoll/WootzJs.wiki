@@ -9,7 +9,7 @@ The only core feature of C# that is not implemented yet is async/await.  Notably
 
 ####What C# language features are not supported?####
 
-* All numeric types (including `decimal`) are implemented as the native Javascript type.  This means that all numeric types will always return true when asking whether it is any C# numeric type.  
+* All numeric types (including `decimal`) are implemented as the native Javascript `Number` type.  This means that all numeric types will always return true when asking whether it is any C# numeric type.  
 * Async/await are not supported
 
 ####What features are planned in the immediate future?####
