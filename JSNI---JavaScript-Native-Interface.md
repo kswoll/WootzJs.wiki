@@ -2,7 +2,7 @@ Occasionally you may have need to have stricter control of some of the cross-com
 
 * **Syntax Helper**: An expression type has no analog in C#.  Examples include `delete`, `for..in`, `.apply()`, `.call()`, `arguments`, regex literals, etc.
 * **Javascript Overrides**: The expression type exists in Javascript, but the syntax has been co-opted to represent the vagaries of the expression type in terms of C#.  For example, `new` usually calls the generated `$ctor` constructor on the prototype  A Javascript override will allow you to use the same syntax but have it expressed as though you were writing Javascript.  For the case of `new`, that means you can generate a naked `new Foo(...)` expression for any expression type representing `Foo`.
-* **Global Functions**: Javascript allows global functions; C# does not.  Therefore, some global functions such as `encodeURIComponent` are accessible here.
+* **Global Functions**: Javascript allows global functions; C# does not.  Therefore, some global functions such as `parseInt` are accessible here.
 
 ####Syntax Helpers####
 
