@@ -8,6 +8,7 @@ Occasionally you may have need to have stricter control of some of the cross-com
 
 * `Jsni.regex(pattern[, suffix])`: This allows you to create a Javascript regular expression literal.  The result of invoking this method will be the javascript `/pattern` (or `/pattern/suffix`).  
 * `Jsni.reference(stringliteral)`: Used to reference any arbitary Javascript identifier.  The specified identifier is compiled directly into Javascript as an identifier.  The specified string MUST be a C# string-literal as the reference must be determined at compile-time.  If the expression is not a string literal, the build will fail.
+* `Jsni.instanceof(obj, type)`: The C# `is` operator is implemented entirely using the internal C# type system.  If you want to find out in Javascript terms whether an object is an instance of a particular type, then you can use this helper.  The C# expression `Jsni.instanceof(obj, type)` will generate the Javascript `obj instanceof type`.
 
 ####Javascript Overrides####
 
