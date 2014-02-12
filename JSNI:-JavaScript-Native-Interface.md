@@ -14,3 +14,7 @@ Occasionally you may have need to have stricter control of some of the cross-com
 * `Jsni.new(expression)`: Normally when you `new` a class in C#, it will go through several hops, assuming it to be a C# class with a constructor.  Using `Jsni.new` you can simply generate Javascript that will apply the `new` operator to any 'ol expression.  The result of `Jsni.new(Jsni.reference("Date"))` would be `new Date()`.
 
 ####Global Functions####
+
+* `Jsni.parseInt(integerString)`: Standin for the parseInt() global Javascript function.
+* `Jsni.parseFloat(floatString)`: Standin for the parseFloat() global Javascript function.
+* `Jsni.isNaN(number)`: Standin for the isNan() global Javascript function.
