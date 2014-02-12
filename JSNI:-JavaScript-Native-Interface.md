@@ -23,7 +23,7 @@ Occasionally you may have need to have stricter control of some of the cross-com
 
         var func = function(x, y) { return x + y; };
 
-* `Jsni.object(anonymoustypeexpression)`: Normally, when you have C# syntax like `new { Foo = "bar" }`, this anonymous type expression invokes the C# `$ctor` for the generated anonymous type implied by the expression.  This means the initializer invokes setter methods since the anonymous type is composed of properties.  This is exactly what you want when operating within C#.  But if you need to express a normal Javascript object literal (the syntactical equivalent to anonymous types) you'll need to use this helper.  For example, `Jsni.object(new { Foo = "bar" })` will generate to `{ Foo: "bar" }`.
+* `Jsni.object(anonymoustypeexpression)`: Normally, when you have C# syntax like `new { Foo = "bar" }`, this anonymous type expression invokes the C# `$ctor` for the generated anonymous type implied by the expression.  This means the initializer invokes setter methods since the anonymous type is composed of properties.  This is exactly what you want when operating within C#.  But if you need to express a normal Javascript object literal (the syntactical equivalent to anonymous types) you'll need to use this helper.  For example, `Jsni.object(new { Foo = "bar" })` will generate to `{ Foo: "bar" }`.  Similar to `Jsni.reference`, you *must* pass an anonymous type expression to this method.  Failure to do so will fail the build.
 
 ####Global Functions####
 
