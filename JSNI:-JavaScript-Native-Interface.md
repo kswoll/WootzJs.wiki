@@ -12,6 +12,15 @@ Occasionally you may have need to have stricter control of some of the cross-com
 ####Javascript Overrides####
 
 * `Jsni.new(expression)`: Normally when you `new` a class in C#, it will go through several hops, assuming it to be a C# class with a constructor.  Using `Jsni.new` you can simply generate Javascript that will apply the `new` operator to any 'ol expression.  The result of `Jsni.new(Jsni.reference("Date"))` would be `new Date()`.
+* Lambdas: The syntax `x => x.Foo == "bar"` is compiled into a call to a special global function called `$delegate`.  This is very similar to the EcmaScript5's `bind` function.  However, it also loads into the function the requisite data and methods to qualify as a C# delegate.  (for example, it captures `this` such that invoking the delegate has a `this` that a C# programmer would expect, rather than `null` or `window` object which would happen in Javascript.)  However, if for whatever reason you want to emulate the Javascript syntax of `var func = function(x, y) { return x + y; }`, you can use the multitude of `function` and `procedure` overloads (for `Func<...>` and `Action<...>` respectively) in `Jsni` to render such a function.  For example:
+
+    The C# syntax:
+
+        var func = Jsni.function((x, y) => x + y);
+
+    Will generate into:
+
+        var func = function(x, y) { return x + y; };
 
 ####Global Functions####
 
