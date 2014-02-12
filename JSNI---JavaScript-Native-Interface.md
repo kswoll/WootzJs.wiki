@@ -7,6 +7,7 @@ Occasionally you may have need to have stricter control of some of the cross-com
 ####Syntax Helpers####
 
 * `Jsni.regex(pattern[, suffix])`: This allows you to create a Javascript regular expression literal.  The result of invoking this method will be the javascript `/pattern` (or `/pattern/suffix`).  
+* `Jsni.reference(stringliteral)`: Used to reference any arbitary Javascript identifier.  The specified identifier is compiled directly into Javascript as an identifier.  The specified string MUST be a C# string-literal as the reference must be determined at compile-time.
 
 ####Javascript Overrides####
 
