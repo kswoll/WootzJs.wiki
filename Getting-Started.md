@@ -1,4 +1,4 @@
-For the time being, there is no plugin, installer, project template, etc.  So to create a new WootzJs project, you have to perform a few manual steps.  Automation of this is planned for the future.  
+For the time being, there is no plugin, installer, project template, etc.  So to create a new WootzJs project, you have to perform a few manual steps.  Automation of this is planned for the future.  Before opening the WootzJs.sln solution for the first time, please run the `build.bat` folder located in the repo root.  (It expects an `msbuild.exe` to exist in the `Framework64` folder of `c:\Windows\Microsoft.Net`)  This will ensure that the key projects build in the correct order.  This is necessary because we provide a custom implementation of `mscorlib`, which the other projects depend on.  Thus it's important that first the compiler itself, then `WootzJs.Runtime`, and finally the rest of the solution be built in that order.  Once you've done this the first time, you shouldn't have to worry about it again.
 
 Let's start with a simple "Hello World" app, where the message is printed out to your browser's developer console.  
 
