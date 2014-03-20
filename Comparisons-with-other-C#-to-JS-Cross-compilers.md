@@ -64,7 +64,7 @@ Notable Language Features Supported:
 * lambdas and delegates (with proper capturing of `this`)
 * generics support in both the compiler and the runtime
 * C# semantics for closures (if you capture a variable via closure, that variable retains its value
-at the time of capture if the value were to change in the outer scope.
+at the time of capture if the value were to change in the outer scope)
 
 There are extensive QUnit tests that allow for a high degree of confidence in the reliability
 of its output.  It is implemented using Roslyn, which means it will be first in line to take
