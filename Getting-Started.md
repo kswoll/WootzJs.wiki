@@ -21,7 +21,7 @@ Let's start with a simple "Hello World" app, where the message is printed out to
     b. And then:
 
         <PropertyGroup>
-            <PostBuildEvent>c:\dev\WootzJs\WootzJs.Compiler\bin\debug\WootzJs.Compiler.exe $(ProjectPath) $(OutDir)
+            <PostBuildEvent>c:\dev\WootzJs\WootzJs.Compiler\bin\debug\WootzJs.Compiler.exe $(MSBuildProjectFullPath) $(OutputPath)
                 if errorlevel 1 goto BuildEventFailed
                 copy c:\dev\WootzJs\build\mscorlib.js $(TargetDir)
                 if errorlevel 1 goto BuildEventFailed
